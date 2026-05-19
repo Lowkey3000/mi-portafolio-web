@@ -1,15 +1,15 @@
 const experience = [
   {
     role: "Fullstack Developer",
-    company: "Empresa / Freelance",
-    period: "2023 — Presente",
+    company: "Zeialab",
+    period: "2025 — Presente",
     description: "Desarrollo de aplicaciones web fullstack con React, Next.js y Node.js.",
   },
   {
-    role: "UI/UX Designer",
-    company: "Empresa anterior",
-    period: "2021 — 2023",
-    description: "Diseño de interfaces y sistemas de diseño para productos digitales.",
+    role: "Lider de Proyecto Informático",
+    company: "Zeialab",
+    period: "2025 — PRESENTE",
+    description: "Liderazgo en el desarrollo y gestión de proyectos informáticos, bajo metodologías ágiles y no ágiles.",
   },
 ]
 
